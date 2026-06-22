@@ -1,0 +1,33 @@
+Jun 22 08:21:47.394 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 22 08:21:47.394 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 43773.
+Jun 22 08:21:47.401 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 22 08:21:47.402 HYPERVISOR: exec_cmd: hypervisor working_dir /home/faife/GNS3/projects/project/project-files/dynamips 
+Jun 22 08:21:47.402 GENERAL: working_dir=/home/faife/GNS3/projects/project/project-files/dynamips
+Jun 22 08:21:47.402 HYPERVISOR: exec_cmd: hypervisor working_dir /home/faife/GNS3/projects/project/project-files/dynamips/8ffac7bf-113c-4cfb-8d6d-f5c83574dd40 
+Jun 22 08:21:47.402 GENERAL: working_dir=/home/faife/GNS3/projects/project/project-files/dynamips/8ffac7bf-113c-4cfb-8d6d-f5c83574dd40
+Jun 22 08:21:47.402 HYPERVISOR: exec_cmd: vm create R-Nampula 3 c3725 
+Jun 22 08:21:47.402 VM: VM R-Nampula created.
+Jun 22 08:21:47.403 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-Nampula 5002 
+Jun 22 08:21:47.403 HYPERVISOR: exec_cmd: c3725 get_mac_addr R-Nampula 
+Jun 22 08:21:47.403 HYPERVISOR: exec_cmd: vm set_disk0 R-Nampula 0 
+Jun 22 08:21:47.404 HYPERVISOR: exec_cmd: vm get_status R-Nampula 
+Jun 22 08:21:47.404 HYPERVISOR: exec_cmd: vm set_idle_pc R-Nampula 0x60c086a8 
+Jun 22 08:21:47.404 HYPERVISOR: exec_cmd: vm set_ios R-Nampula /home/faife/Downloads/File/REDES SETUP/RECM SETUP/Cisco 3725/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 22 08:21:47.405 HYPERVISOR: exec_cmd: c3725 set_mac_addr R-Nampula c203.1269.0000 
+Jun 22 08:21:47.405 HYPERVISOR: exec_cmd: vm set_nvram R-Nampula 256 
+Jun 22 08:21:47.405 HYPERVISOR: exec_cmd: vm set_ram R-Nampula 256 
+Jun 22 08:21:47.406 HYPERVISOR: exec_cmd: vm get_status R-Nampula 
+Jun 22 08:21:47.406 HYPERVISOR: exec_cmd: vm slot_add_binding R-Nampula 1 0 NM-1FE-TX 
+Jun 22 08:21:48.841 HYPERVISOR: exec_cmd: nio create_udp udp-79189129-fdfa-419c-9872-ad8f09f9efb7 10010 127.0.0.1 10011 
+Jun 22 08:21:49.054 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-Nampula 0 0 udp-79189129-fdfa-419c-9872-ad8f09f9efb7 
+Jun 22 08:21:49.056 HYPERVISOR: exec_cmd: vm get_status R-Nampula 
+Jun 22 08:21:49.486 HYPERVISOR: exec_cmd: nio create_udp udp-7cccfb3c-d822-41a0-86a4-985ed7f16086 10022 127.0.0.1 10023 
+Jun 22 08:21:49.487 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-Nampula 0 1 udp-7cccfb3c-d822-41a0-86a4-985ed7f16086 
+Jun 22 08:21:49.488 HYPERVISOR: exec_cmd: vm get_status R-Nampula 
+Jun 22 08:43:09.056 HYPERVISOR: exec_cmd: vm set_ghost_status R-Nampula 2 
+Jun 22 08:43:09.056 HYPERVISOR: exec_cmd: vm set_ghost_file R-Nampula /home/faife/GNS3/projects/project/project-files/dynamips/c3725-adventerprisek9-mz.124-15.T14.image-256.ghost 
+Jun 22 08:43:09.057 HYPERVISOR: exec_cmd: vm get_status R-Nampula 
+Jun 22 08:43:09.057 HYPERVISOR: exec_cmd: vm set_config R-Nampula configs/i3_startup-config.cfg 
+Jun 22 08:43:09.058 HYPERVISOR: exec_cmd: vm start R-Nampula 
+Jun 22 08:43:39.304 HYPERVISOR: exec_cmd: vm extract_config R-Nampula 
+Jun 22 08:43:39.313 HYPERVISOR: exec_cmd: vm extract_config R-Nampula 

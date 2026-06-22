@@ -1,0 +1,21 @@
+Jun 22 08:21:47.481 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 22 08:21:47.481 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 38107.
+Jun 22 08:21:47.488 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 22 08:21:47.488 HYPERVISOR: exec_cmd: hypervisor working_dir /home/faife/GNS3/projects/project/project-files/dynamips 
+Jun 22 08:21:47.488 GENERAL: working_dir=/home/faife/GNS3/projects/project/project-files/dynamips
+Jun 22 08:21:47.489 HYPERVISOR: exec_cmd: ethsw create SW-Maputo 
+Jun 22 08:21:49.249 HYPERVISOR: exec_cmd: nio create_udp udp-e9eb27f7-0bdb-4e54-ae93-dc81816040d6 10013 127.0.0.1 10012 
+Jun 22 08:21:49.249 HYPERVISOR: exec_cmd: ethsw add_nio SW-Maputo udp-e9eb27f7-0bdb-4e54-ae93-dc81816040d6 
+Jun 22 08:21:49.270 HYPERVISOR: exec_cmd: ethsw set_dot1q_port SW-Maputo udp-e9eb27f7-0bdb-4e54-ae93-dc81816040d6 1 
+Jun 22 08:21:49.591 HYPERVISOR: exec_cmd: nio create_udp udp-2d8cf7e2-c176-43ad-a356-c5d88562e2ec 10024 127.0.0.1 10025 
+Jun 22 08:21:49.591 HYPERVISOR: exec_cmd: ethsw add_nio SW-Maputo udp-2d8cf7e2-c176-43ad-a356-c5d88562e2ec 
+Jun 22 08:21:49.612 HYPERVISOR: exec_cmd: ethsw set_access_port SW-Maputo udp-2d8cf7e2-c176-43ad-a356-c5d88562e2ec 10 
+Jun 22 08:21:49.715 HYPERVISOR: exec_cmd: nio create_udp udp-d7c03371-939e-4dbe-a020-639df836a3bf 10026 127.0.0.1 10027 
+Jun 22 08:21:49.715 HYPERVISOR: exec_cmd: ethsw add_nio SW-Maputo udp-d7c03371-939e-4dbe-a020-639df836a3bf 
+Jun 22 08:21:49.732 HYPERVISOR: exec_cmd: ethsw set_access_port SW-Maputo udp-d7c03371-939e-4dbe-a020-639df836a3bf 20 
+Jun 22 08:21:49.835 HYPERVISOR: exec_cmd: nio create_udp udp-2e7f603a-5f6f-4b92-9f36-17f505c395af 10028 127.0.0.1 10029 
+Jun 22 08:21:49.835 HYPERVISOR: exec_cmd: ethsw add_nio SW-Maputo udp-2e7f603a-5f6f-4b92-9f36-17f505c395af 
+Jun 22 08:21:49.853 HYPERVISOR: exec_cmd: ethsw set_access_port SW-Maputo udp-2e7f603a-5f6f-4b92-9f36-17f505c395af 30 
+Jun 22 08:21:50.435 HYPERVISOR: exec_cmd: nio create_udp udp-ef0a4c67-09bb-4b7b-99bd-be4daf3af4c9 10039 127.0.0.1 10038 
+Jun 22 08:21:50.435 HYPERVISOR: exec_cmd: ethsw add_nio SW-Maputo udp-ef0a4c67-09bb-4b7b-99bd-be4daf3af4c9 
+Jun 22 08:21:50.455 HYPERVISOR: exec_cmd: ethsw set_access_port SW-Maputo udp-ef0a4c67-09bb-4b7b-99bd-be4daf3af4c9 50 

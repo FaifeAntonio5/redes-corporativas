@@ -1,0 +1,61 @@
+Jun 19 14:43:07.554 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 19 14:43:07.554 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 56837.
+Jun 19 14:43:07.561 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 19 14:43:07.561 HYPERVISOR: exec_cmd: hypervisor working_dir /home/faife/GNS3/projects/project/project-files/dynamips 
+Jun 19 14:43:07.561 GENERAL: working_dir=/home/faife/GNS3/projects/project/project-files/dynamips
+Jun 19 14:43:07.562 HYPERVISOR: exec_cmd: hypervisor working_dir /home/faife/GNS3/projects/project/project-files/dynamips/1cf09c68-6b92-4e40-a75b-4df6d60fe7fa 
+Jun 19 14:43:07.562 GENERAL: working_dir=/home/faife/GNS3/projects/project/project-files/dynamips/1cf09c68-6b92-4e40-a75b-4df6d60fe7fa
+Jun 19 14:43:07.562 HYPERVISOR: exec_cmd: vm create R1 1 c3725 
+Jun 19 14:43:07.562 VM: VM R1 created.
+Jun 19 14:43:07.563 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5000 
+Jun 19 14:43:07.563 HYPERVISOR: exec_cmd: c3725 get_mac_addr R1 
+Jun 19 14:43:07.564 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Jun 19 14:43:07.565 HYPERVISOR: exec_cmd: vm get_status R1 
+Jun 19 14:43:07.565 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x60c086a8 
+Jun 19 14:43:07.566 HYPERVISOR: exec_cmd: vm set_ios R1 /home/faife/Downloads/File/REDES SETUP/RECM SETUP/Cisco 3725/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 19 14:43:07.567 HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+Jun 19 14:43:07.567 HYPERVISOR: exec_cmd: vm get_status R1 
+Jun 19 14:43:07.568 HYPERVISOR: exec_cmd: vm slot_add_binding R1 1 0 NM-1FE-TX 
+Jun 19 14:44:03.184 HYPERVISOR: exec_cmd: vm rename R1 R-Maputo 
+Jun 19 14:51:22.084 HYPERVISOR: exec_cmd: nio create_udp udp-c21690a2-f00b-4eef-bace-4a50b3d57ee5 10002 127.0.0.1 10003 
+Jun 19 14:51:22.296 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-Maputo 0 0 udp-c21690a2-f00b-4eef-bace-4a50b3d57ee5 
+Jun 19 14:51:22.298 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 14:51:34.857 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 14:51:34.857 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R-Maputo 0 0 
+Jun 19 14:51:34.860 HYPERVISOR: exec_cmd: nio delete udp-c21690a2-f00b-4eef-bace-4a50b3d57ee5 
+Jun 19 14:53:20.414 HYPERVISOR: exec_cmd: nio create_udp udp-95d48d92-08ea-43d9-b057-4cf372e0223f 10002 127.0.0.1 10003 
+Jun 19 14:53:20.415 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-Maputo 0 0 udp-95d48d92-08ea-43d9-b057-4cf372e0223f 
+Jun 19 14:53:20.415 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 14:53:31.535 HYPERVISOR: exec_cmd: nio create_udp udp-6f8268a0-6e29-4cb3-8d24-1e40eafd7040 10008 127.0.0.1 10009 
+Jun 19 14:53:31.536 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-Maputo 0 1 udp-6f8268a0-6e29-4cb3-8d24-1e40eafd7040 
+Jun 19 14:53:31.536 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 14:53:49.991 HYPERVISOR: exec_cmd: nio create_udp udp-6694105d-6795-42ab-adfe-c39abc4c24b7 10014 127.0.0.1 10015 
+Jun 19 14:53:49.992 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-Maputo 1 0 udp-6694105d-6795-42ab-adfe-c39abc4c24b7 
+Jun 19 14:53:49.993 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 14:54:11.622 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 14:54:11.622 HYPERVISOR: exec_cmd: vm slot_add_binding R-Maputo 2 0 NM-1FE-TX 
+Jun 19 14:54:20.746 HYPERVISOR: exec_cmd: nio create_udp udp-92413b7d-186d-4a14-8774-9a86e5c3fb68 10018 127.0.0.1 10019 
+Jun 19 14:54:20.749 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-Maputo 2 0 udp-92413b7d-186d-4a14-8774-9a86e5c3fb68 
+Jun 19 14:54:20.750 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 23:31:03.792 HYPERVISOR: exec_cmd: vm set_ghost_status R-Maputo 2 
+Jun 19 23:31:03.797 HYPERVISOR: exec_cmd: vm set_ghost_file R-Maputo /home/faife/GNS3/projects/project/project-files/dynamips/c3725-adventerprisek9-mz.124-15.T14.image-128.ghost 
+Jun 19 23:31:03.800 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 23:31:03.802 HYPERVISOR: exec_cmd: vm set_config R-Maputo configs/i1_startup-config.cfg 
+Jun 19 23:31:03.803 HYPERVISOR: exec_cmd: vm start R-Maputo 
+Jun 19 23:31:34.069 HYPERVISOR: exec_cmd: vm extract_config R-Maputo 
+Jun 19 23:31:34.074 HYPERVISOR: exec_cmd: vm extract_config R-Maputo 
+Jun 19 23:43:04.199 HYPERVISOR: exec_cmd: vm extract_config R-Maputo 
+Jun 19 23:43:04.206 HYPERVISOR: exec_cmd: vm extract_config R-Maputo 
+Jun 19 23:59:12.586 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 23:59:12.588 HYPERVISOR: exec_cmd: vm stop R-Maputo 
+Jun 19 23:59:12.842 VM: VM R-Maputo shutdown.
+Jun 19 23:59:12.843 HYPERVISOR: exec_cmd: vm extract_config R-Maputo 
+Jun 19 23:59:46.639 HYPERVISOR: exec_cmd: vm set_ghost_status R-Maputo 2 
+Jun 19 23:59:46.642 HYPERVISOR: exec_cmd: vm set_ghost_file R-Maputo /home/faife/GNS3/projects/project/project-files/dynamips/c3725-adventerprisek9-mz.124-15.T14.image-128.ghost 
+Jun 19 23:59:46.644 HYPERVISOR: exec_cmd: vm get_status R-Maputo 
+Jun 19 23:59:46.647 HYPERVISOR: exec_cmd: vm set_config R-Maputo configs/i1_startup-config.cfg 
+Jun 19 23:59:46.651 HYPERVISOR: exec_cmd: vm start R-Maputo 
+Jun 20 00:00:16.937 HYPERVISOR: exec_cmd: vm extract_config R-Maputo 
+Jun 20 00:00:16.942 HYPERVISOR: exec_cmd: vm extract_config R-Maputo 
+Jun 20 00:17:17.138 HYPERVISOR: exec_cmd: vm extract_config R-Maputo 
+Jun 20 00:17:17.153 HYPERVISOR: exec_cmd: vm extract_config R-Maputo 

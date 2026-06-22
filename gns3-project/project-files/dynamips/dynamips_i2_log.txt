@@ -1,0 +1,48 @@
+Jun 22 08:21:47.356 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 22 08:21:47.356 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 59145.
+Jun 22 08:21:47.364 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 22 08:21:47.364 HYPERVISOR: exec_cmd: hypervisor working_dir /home/faife/GNS3/projects/project/project-files/dynamips 
+Jun 22 08:21:47.364 GENERAL: working_dir=/home/faife/GNS3/projects/project/project-files/dynamips
+Jun 22 08:21:47.365 HYPERVISOR: exec_cmd: hypervisor working_dir /home/faife/GNS3/projects/project/project-files/dynamips/c1a441ba-246e-46a4-8c16-da428ead73cf 
+Jun 22 08:21:47.365 GENERAL: working_dir=/home/faife/GNS3/projects/project/project-files/dynamips/c1a441ba-246e-46a4-8c16-da428ead73cf
+Jun 22 08:21:47.365 HYPERVISOR: exec_cmd: vm create R-Beira 2 c3725 
+Jun 22 08:21:47.365 VM: VM R-Beira created.
+Jun 22 08:21:47.365 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-Beira 5001 
+Jun 22 08:21:47.365 HYPERVISOR: exec_cmd: c3725 get_mac_addr R-Beira 
+Jun 22 08:21:47.366 HYPERVISOR: exec_cmd: vm set_disk0 R-Beira 0 
+Jun 22 08:21:47.366 HYPERVISOR: exec_cmd: vm get_status R-Beira 
+Jun 22 08:21:47.366 HYPERVISOR: exec_cmd: vm set_idle_pc R-Beira 0x60c086a8 
+Jun 22 08:21:47.366 HYPERVISOR: exec_cmd: vm set_ios R-Beira /home/faife/Downloads/File/REDES SETUP/RECM SETUP/Cisco 3725/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 22 08:21:47.367 HYPERVISOR: exec_cmd: c3725 set_mac_addr R-Beira c202.124d.0000 
+Jun 22 08:21:47.367 HYPERVISOR: exec_cmd: vm set_nvram R-Beira 256 
+Jun 22 08:21:47.367 HYPERVISOR: exec_cmd: vm set_ram R-Beira 256 
+Jun 22 08:21:47.368 HYPERVISOR: exec_cmd: vm get_status R-Beira 
+Jun 22 08:21:47.368 HYPERVISOR: exec_cmd: vm slot_add_binding R-Beira 1 0 NM-1FE-TX 
+Jun 22 08:21:48.409 HYPERVISOR: exec_cmd: nio create_udp udp-e918ed05-d47a-4d98-8c75-e059f5921a24 10004 127.0.0.1 10005 
+Jun 22 08:21:48.634 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-Beira 0 0 udp-e918ed05-d47a-4d98-8c75-e059f5921a24 
+Jun 22 08:21:48.635 HYPERVISOR: exec_cmd: vm get_status R-Beira 
+Jun 22 08:21:49.379 HYPERVISOR: exec_cmd: nio create_udp udp-580a1902-ec06-4eef-9479-cc78023448a9 10018 127.0.0.1 10019 
+Jun 22 08:21:49.380 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-Beira 0 1 udp-580a1902-ec06-4eef-9479-cc78023448a9 
+Jun 22 08:21:49.381 HYPERVISOR: exec_cmd: vm get_status R-Beira 
+Jun 22 08:43:08.593 HYPERVISOR: exec_cmd: vm create Ghost 0 c3725 
+Jun 22 08:43:08.594 VM: VM Ghost created.
+Jun 22 08:43:08.596 HYPERVISOR: exec_cmd: vm set_ios Ghost /home/faife/Downloads/File/REDES SETUP/RECM SETUP/Cisco 3725/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 22 08:43:08.602 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Jun 22 08:43:08.607 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost /home/faife/GNS3/projects/project/project-files/dynamips/c3725-adventerprisek9-mz.124-15.T14.image-256.ghost 
+Jun 22 08:43:08.608 HYPERVISOR: exec_cmd: vm set_ram Ghost 256 
+Jun 22 08:43:08.610 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Jun 22 08:43:08.613 HYPERVISOR: exec_cmd: vm set_config Ghost configs/i0_startup-config.cfg 
+Jun 22 08:43:08.613 HYPERVISOR: exec_cmd: vm start Ghost 
+Jun 22 08:43:09.000 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Jun 22 08:43:09.001 HYPERVISOR: exec_cmd: vm stop Ghost 
+Jun 22 08:43:09.053 VM: VM Ghost shutdown.
+Jun 22 08:43:09.053 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Jun 22 08:43:09.054 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Jun 22 08:43:09.054 VM: VM Ghost destroyed.
+Jun 22 08:43:09.055 HYPERVISOR: exec_cmd: vm set_ghost_status R-Beira 2 
+Jun 22 08:43:09.055 HYPERVISOR: exec_cmd: vm set_ghost_file R-Beira /home/faife/GNS3/projects/project/project-files/dynamips/c3725-adventerprisek9-mz.124-15.T14.image-256.ghost 
+Jun 22 08:43:09.056 HYPERVISOR: exec_cmd: vm get_status R-Beira 
+Jun 22 08:43:09.056 HYPERVISOR: exec_cmd: vm set_config R-Beira configs/i2_startup-config.cfg 
+Jun 22 08:43:09.056 HYPERVISOR: exec_cmd: vm start R-Beira 
+Jun 22 08:43:39.308 HYPERVISOR: exec_cmd: vm extract_config R-Beira 
+Jun 22 08:43:39.313 HYPERVISOR: exec_cmd: vm extract_config R-Beira 

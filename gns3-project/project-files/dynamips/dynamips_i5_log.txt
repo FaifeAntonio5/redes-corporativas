@@ -1,0 +1,15 @@
+Jun 22 08:21:47.508 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 22 08:21:47.508 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 45533.
+Jun 22 08:21:47.515 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 22 08:21:47.515 HYPERVISOR: exec_cmd: hypervisor working_dir /home/faife/GNS3/projects/project/project-files/dynamips 
+Jun 22 08:21:47.515 GENERAL: working_dir=/home/faife/GNS3/projects/project/project-files/dynamips
+Jun 22 08:21:47.515 HYPERVISOR: exec_cmd: ethsw create SW-Beira 
+Jun 22 08:21:49.392 HYPERVISOR: exec_cmd: nio create_udp udp-70edfc96-7bc0-4ead-9e7e-4c77987210d4 10017 127.0.0.1 10016 
+Jun 22 08:21:49.393 HYPERVISOR: exec_cmd: ethsw add_nio SW-Beira udp-70edfc96-7bc0-4ead-9e7e-4c77987210d4 
+Jun 22 08:21:49.397 HYPERVISOR: exec_cmd: ethsw set_dot1q_port SW-Beira udp-70edfc96-7bc0-4ead-9e7e-4c77987210d4 1 
+Jun 22 08:21:50.195 HYPERVISOR: exec_cmd: nio create_udp udp-6cdfda4d-1dec-49cd-8a97-b4009b61c3f8 10034 127.0.0.1 10035 
+Jun 22 08:21:50.196 HYPERVISOR: exec_cmd: ethsw add_nio SW-Beira udp-6cdfda4d-1dec-49cd-8a97-b4009b61c3f8 
+Jun 22 08:21:50.200 HYPERVISOR: exec_cmd: ethsw set_access_port SW-Beira udp-6cdfda4d-1dec-49cd-8a97-b4009b61c3f8 10 
+Jun 22 08:21:50.307 HYPERVISOR: exec_cmd: nio create_udp udp-08bfa6f8-c9dc-489b-8255-e282f57be192 10036 127.0.0.1 10037 
+Jun 22 08:21:50.307 HYPERVISOR: exec_cmd: ethsw add_nio SW-Beira udp-08bfa6f8-c9dc-489b-8255-e282f57be192 
+Jun 22 08:21:50.321 HYPERVISOR: exec_cmd: ethsw set_access_port SW-Beira udp-08bfa6f8-c9dc-489b-8255-e282f57be192 20 

@@ -1,0 +1,15 @@
+Jun 22 08:21:47.534 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 22 08:21:47.534 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 35045.
+Jun 22 08:21:47.541 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 22 08:21:47.542 HYPERVISOR: exec_cmd: hypervisor working_dir /home/faife/GNS3/projects/project/project-files/dynamips 
+Jun 22 08:21:47.542 GENERAL: working_dir=/home/faife/GNS3/projects/project/project-files/dynamips
+Jun 22 08:21:47.542 HYPERVISOR: exec_cmd: ethsw create SW-Nampula 
+Jun 22 08:21:49.497 HYPERVISOR: exec_cmd: nio create_udp udp-fa7e2af8-b633-4ebe-830e-6de918a24b06 10021 127.0.0.1 10020 
+Jun 22 08:21:49.498 HYPERVISOR: exec_cmd: ethsw add_nio SW-Nampula udp-fa7e2af8-b633-4ebe-830e-6de918a24b06 
+Jun 22 08:21:49.505 HYPERVISOR: exec_cmd: ethsw set_dot1q_port SW-Nampula udp-fa7e2af8-b633-4ebe-830e-6de918a24b06 1 
+Jun 22 08:21:49.956 HYPERVISOR: exec_cmd: nio create_udp udp-9af18d59-aa75-4bed-bc29-d50724f593bb 10030 127.0.0.1 10031 
+Jun 22 08:21:49.956 HYPERVISOR: exec_cmd: ethsw add_nio SW-Nampula udp-9af18d59-aa75-4bed-bc29-d50724f593bb 
+Jun 22 08:21:49.967 HYPERVISOR: exec_cmd: ethsw set_access_port SW-Nampula udp-9af18d59-aa75-4bed-bc29-d50724f593bb 10 
+Jun 22 08:21:50.074 HYPERVISOR: exec_cmd: nio create_udp udp-cc5f1b38-a5f7-4906-8fc4-392fef6db58c 10032 127.0.0.1 10033 
+Jun 22 08:21:50.074 HYPERVISOR: exec_cmd: ethsw add_nio SW-Nampula udp-cc5f1b38-a5f7-4906-8fc4-392fef6db58c 
+Jun 22 08:21:50.087 HYPERVISOR: exec_cmd: ethsw set_access_port SW-Nampula udp-cc5f1b38-a5f7-4906-8fc4-392fef6db58c 30 
