@@ -1,0 +1,40 @@
+! ============================================================
+! CONFIGURAÇÃO COMPLETA — R-Beira (Filial 1)
+! Projeto pessoal de Redes de Computadores
+! Equipamento: Cisco c3725 | Simulado em GNS3
+! ============================================================
+enable
+configure terminal
+hostname R-Beira
+no ip domain-lookup
+!
+interface Loopback0
+ ip address 2.2.2.2 255.255.255.255
+!
+! --- Interface WAN para Maputo ---
+interface FastEthernet0/0
+ ip address 10.0.1.2 255.255.255.252
+ no shutdown
+!
+! --- Sub-interfaces para VLANs da Beira (router-on-a-stick) ---
+interface FastEthernet0/1
+ no ip address
+ no shutdown
+interface FastEthernet0/1.10
+ encapsulation dot1Q 10
+ ip address 192.168.110.1 255.255.255.0
+ ip helper-address 192.168.50.10
+interface FastEthernet0/1.30
+ encapsulation dot1Q 30
+ ip address 192.168.130.1 255.255.255.0
+ ip helper-address 192.168.50.10
+!
+! --- OSPF ---
+router ospf 1
+ router-id 2.2.2.2
+ network 192.168.110.0 0.0.0.255 area 0
+ network 192.168.130.0 0.0.0.255 area 0
+ network 10.0.1.0 0.0.0.3 area 0
+!
+end
+write memory
