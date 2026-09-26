@@ -19,7 +19,7 @@ A empresa hipotética tem sede em **Maputo** (Matriz) e filiais em **Beira** (Fi
 
 **Simulador:** [GNS3](https://www.gns3.com/) com imagem IOS **Cisco c3725**
 
-## 🏗️ Topologia
+## Topologia
 
 Arquitetura **Hub-and-Spoke**, com Maputo como hub central ligado via enlaces WAN ponto-a-ponto a Beira e Nampula.
 
@@ -31,7 +31,7 @@ Arquitetura **Hub-and-Spoke**, com Maputo como hub central ligado via enlaces WA
 | Beira (Filial 1) | 10, 30 | RH, TI |
 | Nampula (Filial 2) | 10, 30 | RH, TI |
 
-## 📁 Estrutura do repositório
+## Estrutura do repositório
 
 ```
 .
@@ -46,7 +46,7 @@ Arquitetura **Hub-and-Spoke**, com Maputo como hub central ligado via enlaces WA
     └── r-nampula.txt           ← configuração do roteador da Filial 2
 ```
 
-## 🚀 Como reproduzir no GNS3
+## Como reproduzir no GNS3
 
 1. Importar a imagem IOS Cisco c3725 no GNS3.
 2. Criar 3 roteadores (`R-Maputo`, `R-Beira`, `R-Nampula`) e 3 switches (`SW-Maputo`, `SW-Beira`, `SW-Nampula`).
@@ -56,10 +56,10 @@ Arquitetura **Hub-and-Spoke**, com Maputo como hub central ligado via enlaces WA
 6. Configurar o servidor (DHCP/DNS) na Matriz com IP `192.168.50.10`.
 7. Validar a rede com os testes descritos na secção 8 do [relatório](docs/relatorio.md).
 
-## 🛠️ Tecnologias e conceitos
+## Tecnologias e conceitos
 
 `GNS3` · `Cisco IOS` · `VLANs (802.1Q)` · `DHCP Relay` · `DNS` · `NAT/PAT` · `OSPF` · `ACLs`
 
-## 👤 Autor
+## Autor
 
 Faife
